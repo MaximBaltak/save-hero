@@ -1,0 +1,15 @@
+{
+  "name": "test3",
+  "version": "1.0.0",
+  "main": "game.js",
+  "type": "module",
+  "scripts": {
+    "start": "serve ." 
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
